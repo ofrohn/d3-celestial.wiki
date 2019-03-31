@@ -1,0 +1,19 @@
+### D3-celestial ToDo page
+
+## Planned Features
+ Zoom setting in config 
+ Azimuth, Elevation coordinates
+ Horizon refraction  
+ Zoom/pan controls  
+ Form with hamburger menu, moves in  
+
+## Nice to have
+ Coordinate transform with animated transition  
+ Animation with ease parameters linear, quad, cubic, sin, exp, circle, bounce 
+ Daylight marker for 360º maps
+ Location selection with Geonames http://api.geonames.org/timezoneJSON?lat=47.01&lng=10.2&username=demo  
+ Mars sky  
+ Expose optional projection argument, different scaling, clip angle  
+ Multipart projections  
+ Data import with [RA/Dec] coordinates
+ Export as SVG

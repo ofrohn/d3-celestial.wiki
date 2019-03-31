@@ -1,4 +1,4 @@
-### D3-celestial ToDo page
+D3-celestial ToDo page
 
 ## Planned Features
  Zoom setting in config 

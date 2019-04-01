@@ -1,8 +1,8 @@
 D3-celestial ToDo page
 
 ## Planned Features
- Zoom setting in config 
- Azimuth, Elevation coordinates
+ Zoom level and extent setting in config  
+ Azimuth, Elevation coordinates  
  Horizon refraction  
  Zoom/pan controls  
  Form with hamburger menu, moves in  

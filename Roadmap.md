@@ -1,12 +1,12 @@
 D3-celestial ToDo page
 
 ## Planned Features
- Zoom level and extent setting in config  
  Azimuth, Elevation coordinates  
  Horizon refraction  
  Zoom/pan controls  
  Form with hamburger menu, moves in  
-
+ Expose more config settings in form  
+ 
 ## Nice to have
  Coordinate transform with animated transition  
  Animation with ease parameters linear, quad, cubic, sin, exp, circle, bounce 
@@ -17,3 +17,6 @@ D3-celestial ToDo page
  Multipart projections  
  Data import with [RA/Dec] coordinates
  Export as SVG
+
+##Done
+ 2019-04-09 Zoom level and extent setting in config  

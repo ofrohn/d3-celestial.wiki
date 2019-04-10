@@ -18,5 +18,5 @@ D3-celestial ToDo page
  Data import with [RA/Dec] coordinates
  Export as SVG
 
-##Done
+## Done
  2019-04-09 Zoom level and extent setting in config  

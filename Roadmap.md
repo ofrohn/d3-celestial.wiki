@@ -3,7 +3,7 @@ D3-celestial ToDo page
 ## Planned Features
  Azimuth, Elevation coordinates  
  Horizon refraction  
- Zoom/pan controls  
+ Zoom/spin/pan controls  
  Form with hamburger menu, moves in  
  Expose more config settings in form  
  

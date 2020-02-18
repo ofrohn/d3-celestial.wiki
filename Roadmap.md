@@ -1,7 +1,7 @@
 D3-celestial ToDo page
 
-## In the works  
- Refactor star naming
+## In the works (V. 0.7)
+ Refactor star naming  
  Other cultures' constellations: Chinese  
  Automatic timezone setting  
  Geolocator globe  

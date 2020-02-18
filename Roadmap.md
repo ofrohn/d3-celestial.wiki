@@ -1,9 +1,10 @@
 D3-celestial ToDo page
 
 ## In the works  
- Geolocator globe  
- Automatic timezone setting  
+ Refactor star naming
  Other cultures' constellations: Chinese  
+ Automatic timezone setting  
+ Geolocator globe  
 
 ## Planned Features
  Azimuth, Elevation coordinates  

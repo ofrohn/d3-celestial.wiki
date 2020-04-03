@@ -5,7 +5,8 @@ D3-celestial ToDo page
  Other cultures' constellations: Chinese  
  Automatic timezone setting  
  Geolocator globe  
-
+ Export as SVG or JSON  
+  
 ## Planned Features
  Azimuth, Elevation coordinates  
  Horizon refraction  
@@ -22,7 +23,6 @@ D3-celestial ToDo page
  Expose optional projection arguments, different scaling, clip angle  
  Multipart projections  
  Data import with [RA/Dec] coordinates  
- Export as SVG or JSON
 
 ## Done
  2019-04-09 Zoom level and extent setting in config  

@@ -23,7 +23,7 @@ D3-celestial ToDo page
  Data import with [RA/Dec] coordinates  
 
 ## Done
- 2020-05 Automatic timezone setting 
+ 2020-05 Automatic timezone setting  
  2020-05 Export as SVG or PNG  
  2020-05 Refactor star naming  
  2020-04 Other cultures' constellations: Chinese  

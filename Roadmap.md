@@ -2,8 +2,8 @@ D3-celestial ToDo page
 
 ## In the works (V. 0.7)
  Other cultures' constellations  
- Automatic timezone setting  
  Geolocator globe  
+ Location selection with timezonedb http://api.timezonedb.com/v2.1/get-time-zone
  Azimuth, Elevation coordinates  
  Horizon refraction  
  Zoom/spin/pan controls  
@@ -17,15 +17,15 @@ D3-celestial ToDo page
  Export as JSON  
  Coordinate transform with animated transition  
  Animation with ease parameters linear, quad, cubic, sin, exp, circle, bounce  
- Location selection with Geonames http://api.geonames.org/timezoneJSON?lat=47.01&lng=10.2&username=demo  
  Mars sky  
  Expose optional projection arguments, different scaling, clip angle  
  Multipart projections  
  Data import with [RA/Dec] coordinates  
 
 ## Done
- 2019-04-09 Zoom level and extent setting in config  
- 2019-12 Daylight sky gradient  
- 2020-04 Other cultures' constellations: Chinese  
+ 2020-05 Automatic timezone setting 
+ 2020-05 Export as SVG or PNG  
  2020-05 Refactor star naming  
- 2020-05  Export as SVG or PNG  
+ 2020-04 Other cultures' constellations: Chinese  
+ 2019-12 Daylight sky gradient   
+ 2019-04 Zoom level and extent setting in config  

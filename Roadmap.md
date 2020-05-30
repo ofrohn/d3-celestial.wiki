@@ -2,8 +2,9 @@ D3-celestial ToDo page
 
 ## In the works (V. 0.7)
  Other cultures' constellations  
+ Return svg/json data programatically without display  
  Geolocator globe  
- Location selection with timezonedb http://api.timezonedb.com/v2.1/get-time-zone
+ Location selection with timezonedb http://api.timezonedb.com/v2.1/get-time-zone  
  Azimuth, Elevation coordinates  
  Horizon refraction  
  Zoom/spin/pan controls  
@@ -11,7 +12,7 @@ D3-celestial ToDo page
 ## Planned Features
  Form with hamburger menu, moves in  
  Expose more config settings in form  
- Name orientation to avoid text outside of map  
+ Text orientation to avoid text outside of map  
 
 ## Nice to have
  Export as JSON  
